@@ -149,7 +149,7 @@ Use case 4:
 
 - We run a scalability test on NAMD itself with the given molecular system. We need to understand how many core we can use for the follow up experiments about the scalability of RP agent.
 - Figure 12 (paper: https://arxiv.org/pdf/1601.05439.pdf) we use a system with 64K atoms and 64 cores (rule of thunb of 1 core per 1k atoms).
-- Input files for the 64k system are at? Check Anton's thesis to get the repository. If we do not find them, we write him an email.
+- Input files for the 64k system are at? Check Anton's thesis to get the repository. If we do not find them, we write him an email. Anton's link to data on his thesis is broken (wrote email to Antons). Try to get the files from Tison from the department (wrote to him too). If everything else fails, download medium test system from AMBER website. 
 
 We assume:
 * 16 cores per worker node;
